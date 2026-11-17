@@ -160,8 +160,6 @@ supabase/schema.sql     criação completa do banco de dados
 
 ## Telas principais
 
-> **PREENCHER:** salve os prints na pasta `docs/prints/` com os nomes abaixo.
-
 | Entrar | Home | Cadastro de animal |
 | --- | --- | --- |
 | ![Entrar](docs/prints/01-entrar.png) | ![Home](docs/prints/02-home.png) | ![Cadastro de animal](docs/prints/03-cadastro-animal.png) |
@@ -176,6 +174,6 @@ supabase/schema.sql     criação completa do banco de dados
 
 ## Vídeo de demonstração
 
-**PREENCHER:** [Link do Vídeo do Youtube](https://www.youtube.com/)
+[Link do Vídeo do Youtube](https://youtu.be/GP2K_RQ_nd4)
 
 O vídeo mostra o app rodando, a jornada principal completa (criar conta, entrar, cadastrar um animal com foto e CEP e ver o cadastro em "Meus cadastros") e os dados sendo salvos e recuperados no Supabase.
